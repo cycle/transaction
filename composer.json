@@ -81,11 +81,18 @@
             "@putenv XDEBUG_MODE=coverage",
             "@putenv DB_DRIVERS=sqlite",
             "infection --ansi --configuration=infection.json --logger-github --threads=max --show-mutations=0"
+        ],
+        "infect:ci-diff": [
+            "Composer\\Config::disableProcessTimeout",
+            "@putenv XDEBUG_MODE=coverage",
+            "@putenv DB_DRIVERS=sqlite",
+            "infection --ansi --configuration=infection.json --logger-github --threads=max --show-mutations=0 --git-diff-lines --ignore-msi-with-no-mutations"
         ]
     },
     "scripts-descriptions": {
         "infect": "Run mutation testing with Infection (install it first: composer bin infection install)",
-        "infect:ci": "Run mutation testing in CI: GitHub annotations and the MSI thresholds"
+        "infect:ci": "Run mutation testing in CI: GitHub annotations and the MSI thresholds",
+        "infect:ci-diff": "Run mutation testing in a pull request: only the lines it adds or changes"
     },
     "extra": {
         "laravel": {
