@@ -1,12 +1,35 @@
 {
     "name": "cycle/transaction",
-    "description": "Transaction abstraction for Cycle ORM: run DBAL operations and a scoped Entity Manager within a single database transaction.",
     "type": "library",
+    "description": "Transaction abstraction for Cycle ORM: run DBAL operations and a scoped Entity Manager within a single database transaction.",
+    "keywords": [
+        "cycle",
+        "cycle-orm",
+        "orm",
+        "dbal",
+        "database",
+        "transaction",
+        "entity-manager",
+        "unit-of-work"
+    ],
+    "homepage": "https://cycle-orm.dev",
     "license": "BSD-3-Clause",
     "authors": [
         {
             "name": "Aleksei Gagarin",
             "homepage": "https://github.com/roxblnfk"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/cycle/transaction/issues",
+        "source": "https://github.com/cycle/transaction",
+        "docs": "https://cycle-orm.dev/docs",
+        "chat": "https://discord.gg/spiralphp"
+    },
+    "funding": [
+        {
+            "type": "github",
+            "url": "https://github.com/sponsors/cycle"
         }
     ],
     "require": {
