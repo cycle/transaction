@@ -1,0 +1,13 @@
+---
+
+# Each suite uploads its own report, and they come from different PHP versions: Oracle runs at most on 8.4, the rest
+# on the newest PHP. The versions disagree on which lines are executable (e.g. a constructor with promoted
+# properties), so the merged total can drop by a few lines of a small codebase with no change to the code.
+coverage:
+  status:
+    project:
+      default:
+        target: auto
+        threshold: 3%
+
+...
