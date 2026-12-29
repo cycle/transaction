@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="7.11.0">
+<files psalm-version="7.58.0@efe7d3f0782eee44f492459d9762e5baec21a38b">
   <file src="src/Internal/EntityManager.php">
+    <MixedArgument>
+      <code><![CDATA[$entityDriver]]></code>
+    </MixedArgument>
     <UndefinedInterfaceMethod>
       <code><![CDATA[getName]]></code>
     </UndefinedInterfaceMethod>
   </file>
   <file src="src/Internal/TransactionImpl.php">
+    <MixedArgument>
+      <code><![CDATA[$db->getDriver()->getName()]]></code>
+    </MixedArgument>
     <UndefinedInterfaceMethod>
       <code><![CDATA[getName]]></code>
     </UndefinedInterfaceMethod>
